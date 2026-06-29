@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR3el012/v1
+canonical_location: https://kanripo.org/bkk/KR3el012/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 跌打損傷方
+  identifiers:
+    krp: KR3el012
+  tags:
+    kr-categories: KR3el
+  source:
+    repository: tls-texts
+    path: data/tls/KR3el012.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3el012_000.yaml, hash: 'sha256:94e068dfa656bf341af1b1cd1a389cb7187d0150340505c1dcfdfedab8badb7b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3el012_000.markers.yaml, hash: 'sha256:ff18e2429254022c5043b9373b44a7d5e3f55ccd948ecdc3f91ece729503a933'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3el012_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 3280
+  label: 正文
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el012_jc_000-d2d20
+    span:
+    - body
+    - 2679
+    - 3280
+  label: 十不治症
+  type: section
+  level: 2
+hash: sha256:01654db8242416f3caf8bac1e2ee52b212245061748d8dc5829855d2398eef24
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
