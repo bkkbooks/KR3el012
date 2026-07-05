@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3el012_000.yaml, hash: 'sha256:94e068dfa656bf341af1b1cd1a389cb7187d0150340505c1dcfdfedab8badb7b'}
+  - {seq: 0, filename: KR3el012_000.yaml, hash: 'sha256:ee6e8a5edc68a788c5fc6215ac8dc581587ee9dd5ba3d66a722ff84be8a38092'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el012_000.markers.yaml, hash: 'sha256:ff18e2429254022c5043b9373b44a7d5e3f55ccd948ecdc3f91ece729503a933'}
+  - {seq: 0, role: markers, filename: assets/KR3el012_000.markers.yaml, hash: 'sha256:295e069133d9be797350dc6cd6d5b5cefc808eca92786580d8ef760d5f415c5b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -40,7 +40,4 @@ table_of_contents:
   label: 十不治症
   type: section
   level: 2
-hash: sha256:01654db8242416f3caf8bac1e2ee52b212245061748d8dc5829855d2398eef24
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e183b36b3acc403de6c4ba8f4e549bdaf0a854c3d9b497c694e5ac142cb09f18
