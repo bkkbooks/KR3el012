@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3el012_000.yaml, hash: 'sha256:94e068dfa656bf341af1b1cd1a389cb7187d0150340505c1dcfdfedab8badb7b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el012_000.markers.yaml, hash: 'sha256:a70a53755575492795ef0d32e64a42f7b314bed508ac40d1af3cf81ffb01f845'}
+  - {seq: 0, role: markers, filename: assets/KR3el012_000.markers.yaml, hash: 'sha256:07820d64cb48ae713cf9300d9fd9a857c7da22f4b30d0020532f630f41abaac1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -40,7 +40,7 @@ table_of_contents:
   label: 十不治症
   type: section
   level: 2
-hash: sha256:82347886923ac0f5af22a22d0b0db4b3055c60af202aba6fdf295e6693b146a1
+hash: sha256:d03f03fbe79db04bb8f6b57ec58a72b41037d0c919cfbfd363548587f899a572
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
